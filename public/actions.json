@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {
+      "pathPattern": "/*",
+      "apiPath": "https://metopq.github.io/solsafe-check/"
+    }
+  ]
+}
