@@ -3,7 +3,7 @@
 **Plain-English Solana Pre-Swap Safety Check, Fair-Price Quote Comparator & Solana Pay Request Link Generator** powered by CoinGecko Onchain API and Solana Mainnet JSON-RPC.
 
 - **Live App:** https://metopq.github.io/solsafe-check/
-- **Demo Video (<= 3 min):** *Link added after upload*
+- **Demo Video (<= 3 min):** https://youtu.be/mSzw2Xj6vtw
 
 ![SolSafe Check Pre-Swap Safety](screenshots/consumer_safety.png)
 ![SolSafe Check Fair Swap & Solana Pay](screenshots/consumer_pay.png)
